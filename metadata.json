@@ -1,0 +1,6 @@
+{
+  "name": "ZARVIQUE Hair Growth Oil",
+  "description": "A luxury Pakistani herbal hair growth oil e-commerce store with Cash on Delivery and WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
